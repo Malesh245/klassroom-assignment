@@ -24,6 +24,7 @@ python -m venv .venv
 ```
 
 Activate the virtual environment:
+
 - **Windows (PowerShell):** `.\.venv\Scripts\Activate.ps1`
 - **macOS / Linux:** `source .venv/bin/activate`
 
@@ -50,7 +51,7 @@ Edit `.env`:
 
 ```env
 GROQ_API_KEY=gsk_your_actual_key_here
-GROQ_MODEL=llama-3.1-8b-instant
+GROQ_MODEL=openai/gpt-oss-120b
 ```
 
 > **Note:** If `GROQ_API_KEY` is missing or invalid, the API will **not** crash—it returns real system metrics alongside a clean fallback diagnostic message.
